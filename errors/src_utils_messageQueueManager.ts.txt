@@ -1,0 +1,13 @@
+# Errors in src/utils/messageQueueManager.ts
+
+src/utils/messageQueueManager.ts(343,53): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(iterable?: Iterable<PromptInputMode>): Set<PromptInputMode>', gave the following error.
+    Argument of type 'string[]' is not assignable to parameter of type 'Iterable<PromptInputMode>'.
+      The types returned by '[Symbol.iterator]().next(...)' are incompatible between these types.
+        Type 'IteratorResult<string, any>' is not assignable to type 'IteratorResult<PromptInputMode, any>'.
+          Type 'IteratorYieldResult<string>' is not assignable to type 'IteratorResult<PromptInputMode, any>'.
+            Type 'IteratorYieldResult<string>' is not assignable to type 'IteratorYieldResult<PromptInputMode>'.
+              Type 'string' is not assignable to type 'PromptInputMode'.
+  Overload 2 of 2, '(values?: readonly PromptInputMode[]): Set<PromptInputMode>', gave the following error.
+    Argument of type 'string[]' is not assignable to parameter of type 'readonly PromptInputMode[]'.
+      Type 'string' is not assignable to type 'PromptInputMode'.

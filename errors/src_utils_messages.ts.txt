@@ -1,0 +1,26 @@
+# Errors in src/utils/messages.ts
+
+src/utils/messages.ts(367,5): error TS2353: Object literal may only specify known properties, and 'server_tool_use' does not exist in type 'BetaUsage'.
+src/utils/messages.ts(902,15): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/messages.ts(904,33): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/messages.ts(919,15): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/messages.ts(920,15): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/messages.ts(922,33): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/messages.ts(938,15): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/messages.ts(940,33): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/messages.ts(986,16): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/messages.ts(987,17): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/messages.ts(994,15): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/messages.ts(995,15): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/messages.ts(1002,17): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/messages.ts(1002,46): error TS2339: Property 'subtype' does not exist on type 'never'.
+src/utils/messages.ts(2562,24): error TS2339: Property 'trim' does not exist on type 'string | (TextBlockParam | ImageBlockParam)[]'.
+  Property 'trim' does not exist on type '(TextBlockParam | ImageBlockParam)[]'.
+src/utils/messages.ts(2731,12): error TS2678: Type '"code_execution_tool_result"' is not comparable to type '"text" | "thinking" | "tool_use" | "redacted_thinking"'.
+src/utils/messages.ts(2732,12): error TS2678: Type '"mcp_tool_use"' is not comparable to type '"text" | "thinking" | "tool_use" | "redacted_thinking"'.
+src/utils/messages.ts(2733,12): error TS2678: Type '"mcp_tool_result"' is not comparable to type '"text" | "thinking" | "tool_use" | "redacted_thinking"'.
+src/utils/messages.ts(2734,12): error TS2678: Type '"container_upload"' is not comparable to type '"text" | "thinking" | "tool_use" | "redacted_thinking"'.
+src/utils/messages.ts(2737,12): error TS2678: Type '"server_tool_use"' is not comparable to type '"text" | "thinking" | "tool_use" | "redacted_thinking"'.
+src/utils/messages.ts(2738,33): error TS2339: Property 'input' does not exist on type 'never'.
+src/utils/messages.ts(2740,13): error TS2698: Spread types may only be created from object types.
+src/utils/messages.ts(2741,48): error TS2339: Property 'input' does not exist on type 'never'.

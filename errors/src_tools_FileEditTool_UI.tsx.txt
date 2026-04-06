@@ -1,0 +1,6 @@
+# Errors in src/tools/FileEditTool/UI.tsx
+
+src/tools/FileEditTool/UI.tsx(3,15): error TS2724: '"diff"' has no exported member named 'StructuredPatchHunk'. Did you mean 'structuredPatch'?
+src/tools/FileEditTool/UI.tsx(222,5): error TS2339: Property 'patch' does not exist on type '{}'.
+src/tools/FileEditTool/UI.tsx(223,5): error TS2339: Property 'firstLine' does not exist on type '{}'.
+src/tools/FileEditTool/UI.tsx(224,5): error TS2339: Property 'fileContent' does not exist on type '{}'.

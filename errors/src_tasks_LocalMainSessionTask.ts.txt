@@ -1,0 +1,7 @@
+# Errors in src/tasks/LocalMainSessionTask.ts
+
+src/tasks/LocalMainSessionTask.ts(213,53): error TS2698: Spread types may only be created from object types.
+src/tasks/LocalMainSessionTask.ts(234,14): error TS2339: Property 'notified' does not exist on type 'unknown'.
+src/tasks/LocalMainSessionTask.ts(238,14): error TS2698: Spread types may only be created from object types.
+src/tasks/LocalMainSessionTask.ts(392,36): error TS2339: Property 'notified' does not exist on type 'unknown'.
+src/tasks/LocalMainSessionTask.ts(393,47): error TS2698: Spread types may only be created from object types.

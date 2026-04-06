@@ -1,0 +1,3 @@
+# Errors in src/utils/gracefulShutdown.ts
+
+src/utils/gracefulShutdown.ts(5,15): error TS2724: '"src/entrypoints/agentSdkTypes.js"' has no exported member named 'ExitReason'. Did you mean 'EXIT_REASONS'?

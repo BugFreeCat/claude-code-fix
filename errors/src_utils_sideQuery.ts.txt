@@ -1,0 +1,3 @@
+# Errors in src/utils/sideQuery.ts
+
+src/utils/sideQuery.ts(26,53): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/@anthropic-ai/sdk/resources/beta/messages/messages".Messages' has no exported member 'BetaJSONOutputFormat'.

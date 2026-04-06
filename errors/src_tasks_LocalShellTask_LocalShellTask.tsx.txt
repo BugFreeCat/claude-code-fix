@@ -1,0 +1,6 @@
+# Errors in src/tasks/LocalShellTask/LocalShellTask.tsx
+
+src/tasks/LocalShellTask/LocalShellTask.tsx(111,14): error TS2339: Property 'notified' does not exist on type 'unknown'.
+src/tasks/LocalShellTask/LocalShellTask.tsx(116,7): error TS2698: Spread types may only be created from object types.
+src/tasks/LocalShellTask/LocalShellTask.tsx(482,47): error TS2339: Property 'notified' does not exist on type 'unknown'.
+src/tasks/LocalShellTask/LocalShellTask.tsx(483,5): error TS2698: Spread types may only be created from object types.

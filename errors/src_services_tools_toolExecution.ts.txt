@@ -1,0 +1,6 @@
+# Errors in src/services/tools/toolExecution.ts
+
+src/services/tools/toolExecution.ts(912,5): error TS2554: Expected 1-2 arguments, but got 3.
+src/services/tools/toolExecution.ts(998,30): error TS2345: Argument of type 'string' is not assignable to parameter of type 'Span'.
+src/services/tools/toolExecution.ts(1173,5): error TS2345: Argument of type 'string' is not assignable to parameter of type 'Span'.
+  Type 'string' is not assignable to type 'Span'.

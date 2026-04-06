@@ -1,0 +1,8 @@
+# Errors in src/services/mcp/config.ts
+
+src/services/mcp/config.ts(1354,22): error TS2339: Property 'command' does not exist on type '{ command: string; args: string[]; type?: "stdio"; env?: Record<string, string>; } | { type: "sse"; url: string; headers?: Record<string, string>; headersHelper?: string; oauth?: { ...; }; } | ... 5 more ... | { ...; }'.
+  Property 'command' does not exist on type '{ type: "sse"; url: string; headers?: Record<string, string>; headersHelper?: string; oauth?: { clientId?: string; callbackPort?: number; authServerMetadataUrl?: string; xaa?: boolean; }; }'.
+src/services/mcp/config.ts(1355,23): error TS2339: Property 'command' does not exist on type '{ command: string; args: string[]; type?: "stdio"; env?: Record<string, string>; } | { type: "sse"; url: string; headers?: Record<string, string>; headersHelper?: string; oauth?: { ...; }; } | ... 5 more ... | { ...; }'.
+  Property 'command' does not exist on type '{ type: "sse"; url: string; headers?: Record<string, string>; headersHelper?: string; oauth?: { clientId?: string; callbackPort?: number; authServerMetadataUrl?: string; xaa?: boolean; }; }'.
+src/services/mcp/config.ts(1356,23): error TS2339: Property 'command' does not exist on type '{ command: string; args: string[]; type?: "stdio"; env?: Record<string, string>; } | { type: "sse"; url: string; headers?: Record<string, string>; headersHelper?: string; oauth?: { ...; }; } | ... 5 more ... | { ...; }'.
+  Property 'command' does not exist on type '{ type: "sse"; url: string; headers?: Record<string, string>; headersHelper?: string; oauth?: { clientId?: string; callbackPort?: number; authServerMetadataUrl?: string; xaa?: boolean; }; }'.

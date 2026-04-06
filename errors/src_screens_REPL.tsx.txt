@@ -1,0 +1,14 @@
+# Errors in src/screens/REPL.tsx
+
+src/screens/REPL.tsx(107,105): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/components/FeedbackSurvey/useFrustrationDetection"' has no exported member 'useFrustrationDetection'.
+src/screens/REPL.tsx(113,102): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/hooks/notifs/useAntOrgWarningNotification"' has no exported member 'useAntOrgWarningNotification'.
+src/screens/REPL.tsx(2608,29): error TS2339: Property 'type' does not exist on type 'never'.
+src/screens/REPL.tsx(2608,87): error TS2339: Property 'data' does not exist on type 'never'.
+src/screens/REPL.tsx(2621,80): error TS2339: Property 'parentToolUseID' does not exist on type 'never'.
+src/screens/REPL.tsx(2621,129): error TS2339: Property 'data' does not exist on type 'never'.
+src/screens/REPL.tsx(2805,12): error TS2304: Cannot find name 'fireCompanionObserver'.
+src/screens/REPL.tsx(4587,128): error TS2322: Type '{ mode: any; spinnerTip: string; responseLengthRef: RefObject<number>; apiMetricsRef: RefObject<{ ttftMs: number; firstTokenTime: number; lastTokenTime: number; responseLengthBaseline: number; endResponseLength: number; }[]>; ... 9 more ...; leaderIsIdle: boolean; }' is not assignable to type 'IntrinsicAttributes & Props'.
+  Property 'apiMetricsRef' does not exist on type 'IntrinsicAttributes & Props'.
+src/screens/REPL.tsx(4850,113): error TS2304: Cannot find name 'UltraplanChoiceDialog'.
+src/screens/REPL.tsx(4852,113): error TS2552: Cannot find name 'UltraplanLaunchDialog'. Did you mean 'ultraplanLaunchPending'?
+src/screens/REPL.tsx(4882,18): error TS2304: Cannot find name 'launchUltraplan'.

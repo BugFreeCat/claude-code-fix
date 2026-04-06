@@ -1,0 +1,11 @@
+# Errors in src/utils/groupToolUses.ts
+
+src/utils/groupToolUses.ts(37,11): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/groupToolUses.ts(37,39): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/groupToolUses.ts(38,25): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/groupToolUses.ts(40,22): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/groupToolUses.ts(94,37): error TS2345: Argument of type 'any' is not assignable to parameter of type 'never'.
+src/utils/groupToolUses.ts(107,13): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/groupToolUses.ts(108,33): error TS2339: Property 'message' does not exist on type 'never'.
+src/utils/groupToolUses.ts(164,13): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/groupToolUses.ts(165,31): error TS2339: Property 'message' does not exist on type 'never'.

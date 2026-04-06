@@ -1,0 +1,11 @@
+# Errors in src/utils/collapseReadSearch.ts
+
+src/utils/collapseReadSearch.ts(899,37): error TS2339: Property 'hookCount' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(901,13): error TS2339: Property 'totalDurationMs' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(902,13): error TS2339: Property 'hookInfos' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(903,42): error TS2339: Property 'hookInfos' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(906,11): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(907,11): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(917,49): error TS2339: Property 'attachment' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(927,15): error TS2339: Property 'type' does not exist on type 'never'.
+src/utils/collapseReadSearch.ts(927,44): error TS2339: Property 'attachment' does not exist on type 'never'.

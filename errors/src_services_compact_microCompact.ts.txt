@@ -1,0 +1,9 @@
+# Errors in src/services/compact/microCompact.ts
+
+src/services/compact/microCompact.ts(57,54): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/services/compact/cachedMicrocompact"' has no exported member 'CachedMCState'.
+src/services/compact/microCompact.ts(59,39): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/services/compact/cachedMicrocompact"' has no exported member 'CacheEditsBlock'.
+src/services/compact/microCompact.ts(71,67): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/services/compact/cachedMicrocompact"' has no exported member 'CachedMCState'.
+src/services/compact/microCompact.ts(89,39): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/services/compact/cachedMicrocompact"' has no exported member 'CacheEditsBlock'.
+src/services/compact/microCompact.ts(100,74): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/services/compact/cachedMicrocompact"' has no exported member 'PinnedCacheEdits'.
+src/services/compact/microCompact.ts(113,44): error TS2694: Namespace '"/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/services/compact/cachedMicrocompact"' has no exported member 'CacheEditsBlock'.
+src/services/compact/microCompact.ts(151,46): error TS2339: Property 'type' does not exist on type 'never'.

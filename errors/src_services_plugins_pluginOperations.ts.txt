@@ -1,0 +1,18 @@
+# Errors in src/services/plugins/pluginOperations.ts
+
+src/services/plugins/pluginOperations.ts(382,20): error TS2339: Property 'reason' does not exist on type 'InstallCoreResult'.
+  Property 'reason' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(386,59): error TS2339: Property 'pluginName' does not exist on type 'InstallCoreResult'.
+  Property 'pluginName' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(391,57): error TS2339: Property 'message' does not exist on type 'InstallCoreResult'.
+  Property 'message' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(396,49): error TS2339: Property 'resolution' does not exist on type 'InstallCoreResult'.
+  Property 'resolution' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(401,38): error TS2339: Property 'pluginName' does not exist on type 'InstallCoreResult'.
+  Property 'pluginName' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(406,38): error TS2339: Property 'pluginName' does not exist on type 'InstallCoreResult'.
+  Property 'pluginName' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(406,72): error TS2339: Property 'blockedDependency' does not exist on type 'InstallCoreResult'.
+  Property 'blockedDependency' does not exist on type '{ ok: true; closure: string[]; depNote: string; }'.
+src/services/plugins/pluginOperations.ts(413,84): error TS2339: Property 'depNote' does not exist on type 'InstallCoreResult'.
+  Property 'depNote' does not exist on type '{ ok: false; reason: "local-source-no-location"; pluginName: string; }'.

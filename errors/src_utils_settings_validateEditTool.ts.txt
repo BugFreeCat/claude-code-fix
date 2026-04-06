@@ -1,0 +1,6 @@
+# Errors in src/utils/settings/validateEditTool.ts
+
+src/utils/settings/validateEditTool.ts(39,92): error TS2339: Property 'error' does not exist on type '{ isValid: true; } | { isValid: false; error: string; fullSchema: string; }'.
+  Property 'error' does not exist on type '{ isValid: true; }'.
+src/utils/settings/validateEditTool.ts(39,134): error TS2339: Property 'fullSchema' does not exist on type '{ isValid: true; } | { isValid: false; error: string; fullSchema: string; }'.
+  Property 'fullSchema' does not exist on type '{ isValid: true; }'.

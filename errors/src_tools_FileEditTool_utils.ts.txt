@@ -1,0 +1,9 @@
+# Errors in src/tools/FileEditTool/utils.ts
+
+src/tools/FileEditTool/utils.ts(1,15): error TS2724: '"diff"' has no exported member named 'StructuredPatchHunk'. Did you mean 'structuredPatch'?
+src/tools/FileEditTool/utils.ts(375,7): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(oldFileName: string, newFileName: string, oldStr: string, newStr: string, oldHeader?: string, newHeader?: string, options?: PatchOptions): ParsedDiff', gave the following error.
+    Object literal may only specify known properties, and 'timeout' does not exist in type 'PatchOptions'.
+  Overload 2 of 2, '(oldFileName: string, newFileName: string, oldStr: string, newStr: string, oldHeader?: string, newHeader?: string, options?: PatchOptions & CallbackOptions<ParsedDiff>): void', gave the following error.
+    Object literal may only specify known properties, and 'timeout' does not exist in type 'PatchOptions & CallbackOptions<ParsedDiff>'.
+src/tools/FileEditTool/utils.ts(383,22): error TS2339: Property 'hunks' does not exist on type 'never'.

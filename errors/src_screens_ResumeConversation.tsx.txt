@@ -1,0 +1,6 @@
+# Errors in src/screens/ResumeConversation.tsx
+
+src/screens/ResumeConversation.tsx(184,58): error TS2339: Property 'command' does not exist on type '{ isCrossProject: true; isSameRepoWorktree: true; projectPath: string; } | { isCrossProject: true; isSameRepoWorktree: false; command: string; projectPath: string; }'.
+  Property 'command' does not exist on type '{ isCrossProject: true; isSameRepoWorktree: true; projectPath: string; }'.
+src/screens/ResumeConversation.tsx(186,50): error TS2339: Property 'command' does not exist on type '{ isCrossProject: true; isSameRepoWorktree: true; projectPath: string; } | { isCrossProject: true; isSameRepoWorktree: false; command: string; projectPath: string; }'.
+  Property 'command' does not exist on type '{ isCrossProject: true; isSameRepoWorktree: true; projectPath: string; }'.

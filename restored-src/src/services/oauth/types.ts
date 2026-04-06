@@ -1,0 +1,24 @@
+// AUTO-GENERATED STUB
+export default {} as any;
+export type BillingType = any;
+export const BillingType: any = undefined;
+export type OAuthProfileResponse = any;
+export const OAuthProfileResponse: any = undefined;
+export type OAuthTokenExchangeResponse = any;
+export const OAuthTokenExchangeResponse: any = undefined;
+export type OAuthTokens = any;
+export const OAuthTokens: any = undefined;
+export type RateLimitTier = any;
+export const RateLimitTier: any = undefined;
+export type ReferralCampaign = any;
+export const ReferralCampaign: any = undefined;
+export type ReferralEligibilityResponse = any;
+export const ReferralEligibilityResponse: any = undefined;
+export type ReferralRedemptionsResponse = any;
+export const ReferralRedemptionsResponse: any = undefined;
+export type ReferrerRewardInfo = any;
+export const ReferrerRewardInfo: any = undefined;
+export type SubscriptionType = any;
+export const SubscriptionType: any = undefined;
+export type UserRolesResponse = any;
+export const UserRolesResponse: any = undefined;

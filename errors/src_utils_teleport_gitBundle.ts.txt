@@ -1,0 +1,12 @@
+# Errors in src/utils/teleport/gitBundle.ts
+
+src/utils/teleport/gitBundle.ts(234,45): error TS2339: Property 'error' does not exist on type 'BundleCreateResult'.
+  Property 'error' does not exist on type '{ ok: true; size: number; scope: BundleScope; }'.
+src/utils/teleport/gitBundle.ts(237,18): error TS2339: Property 'failReason' does not exist on type 'BundleCreateResult'.
+  Property 'failReason' does not exist on type '{ ok: true; size: number; scope: BundleScope; }'.
+src/utils/teleport/gitBundle.ts(242,23): error TS2339: Property 'error' does not exist on type 'BundleCreateResult'.
+  Property 'error' does not exist on type '{ ok: true; size: number; scope: BundleScope; }'.
+src/utils/teleport/gitBundle.ts(243,28): error TS2339: Property 'failReason' does not exist on type 'BundleCreateResult'.
+  Property 'failReason' does not exist on type '{ ok: true; size: number; scope: BundleScope; }'.
+src/utils/teleport/gitBundle.ts(257,46): error TS2339: Property 'error' does not exist on type 'UploadResult'.
+  Property 'error' does not exist on type '{ path: string; fileId: string; size: number; success: true; }'.

@@ -1,0 +1,4 @@
+# Errors in src/services/api/filesApi.ts
+
+src/services/api/filesApi.ts(110,24): error TS2339: Property 'error' does not exist on type 'RetryResult<T>'.
+  Property 'error' does not exist on type '{ done: true; value: T; }'.

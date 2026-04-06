@@ -1,0 +1,6 @@
+# Errors in src/tools/BashTool/bashPermissions.ts
+
+src/tools/BashTool/bashPermissions.ts(1786,21): error TS2339: Property 'reason' does not exist on type 'SemanticCheckResult'.
+  Property 'reason' does not exist on type '{ ok: true; }'.
+src/tools/BashTool/bashPermissions.ts(1819,89): error TS2339: Property 'error' does not exist on type 'ShellParseResult'.
+  Property 'error' does not exist on type '{ success: true; tokens: ParseEntry[]; }'.

@@ -1,0 +1,11 @@
+# Errors in src/tools/FileWriteTool/UI.tsx
+
+src/tools/FileWriteTool/UI.tsx(3,15): error TS2724: '"diff"' has no exported member named 'StructuredPatchHunk'. Did you mean 'structuredPatch'?
+src/tools/FileWriteTool/UI.tsx(282,12): error TS2339: Property 'type' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(285,12): error TS2339: Property 'type' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(296,21): error TS2339: Property 'oldContent' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(296,49): error TS2339: Property 'patch' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(297,94): error TS2339: Property 'patch' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(297,141): error TS2339: Property 'oldContent' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(298,17): error TS2339: Property 'oldContent' does not exist on type 'unknown'.
+src/tools/FileWriteTool/UI.tsx(299,17): error TS2339: Property 'patch' does not exist on type 'unknown'.

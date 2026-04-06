@@ -1,0 +1,4 @@
+# Errors in src/tools/TaskOutputTool/TaskOutputTool.tsx
+
+src/tools/TaskOutputTool/TaskOutputTool.tsx(224,11): error TS2698: Spread types may only be created from object types.
+src/tools/TaskOutputTool/TaskOutputTool.tsx(273,7): error TS2698: Spread types may only be created from object types.

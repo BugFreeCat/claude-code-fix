@@ -1,0 +1,4 @@
+# Errors in src/utils/generators.ts
+
+src/utils/generators.ts(64,15): error TS2322: Type 'void | Awaited<A>' is not assignable to type 'Awaited<A>'.
+  Type 'void' is not assignable to type 'Awaited<A>'.
