@@ -1,8 +1,0 @@
-# Errors in src/tools/FileReadTool/FileReadTool.ts
-
-src/tools/FileReadTool/FileReadTool.ts(902,39): error TS2339: Property 'error' does not exist on type 'PDFResult<PDFExtractPagesResult>'.
-  Property 'error' does not exist on type '{ success: true; data: PDFExtractPagesResult; }'.
-src/tools/FileReadTool/FileReadTool.ts(973,36): error TS2339: Property 'error' does not exist on type 'PDFResult<PDFExtractPagesResult>'.
-  Property 'error' does not exist on type '{ success: true; data: PDFExtractPagesResult; }'.
-src/tools/FileReadTool/FileReadTool.ts(989,34): error TS2339: Property 'error' does not exist on type 'PDFResult<{ type: "pdf"; file: { filePath: string; base64: string; originalSize: number; }; }>'.
-  Property 'error' does not exist on type '{ success: true; data: { type: "pdf"; file: { filePath: string; base64: string; originalSize: number; }; }; }'.

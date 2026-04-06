@@ -1,3 +1,0 @@
-# Errors in src/utils/model/bedrock.ts
-
-src/utils/model/bedrock.ts(85,20): error TS2339: Property 'credentials' does not exist on type 'unknown'.

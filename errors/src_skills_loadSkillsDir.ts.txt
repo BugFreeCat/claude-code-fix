@@ -1,4 +1,0 @@
-# Errors in src/skills/loadSkillsDir.ts
-
-src/skills/loadSkillsDir.ts(1012,25): error TS2349: This expression is not callable.
-  Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/ignore/index")' has no call signatures.

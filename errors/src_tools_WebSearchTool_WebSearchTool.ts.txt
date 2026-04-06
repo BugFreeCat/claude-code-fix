@@ -1,3 +1,0 @@
-# Errors in src/tools/WebSearchTool/WebSearchTool.ts
-
-src/tools/WebSearchTool/WebSearchTool.ts(3,3): error TS2305: Module '"@anthropic-ai/sdk/resources/beta/messages/messages.mjs"' has no exported member 'BetaWebSearchTool20250305'.

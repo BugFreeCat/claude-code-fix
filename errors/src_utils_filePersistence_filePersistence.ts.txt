@@ -1,4 +1,0 @@
-# Errors in src/utils/filePersistence/filePersistence.ts
-
-src/utils/filePersistence/filePersistence.ts(227,23): error TS2339: Property 'error' does not exist on type 'UploadResult'.
-  Property 'error' does not exist on type '{ path: string; fileId: string; size: number; success: true; }'.

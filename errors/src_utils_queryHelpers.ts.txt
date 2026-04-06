@@ -1,5 +1,0 @@
-# Errors in src/utils/queryHelpers.ts
-
-src/utils/queryHelpers.ts(65,20): error TS2339: Property 'type' does not exist on type 'unknown'.
-src/utils/queryHelpers.ts(66,20): error TS2339: Property 'type' does not exist on type 'unknown'.
-src/utils/queryHelpers.ts(67,20): error TS2339: Property 'type' does not exist on type 'unknown'.

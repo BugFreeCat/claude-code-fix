@@ -1,4 +1,0 @@
-# Errors in src/tools/BashTool/sedValidation.ts
-
-src/tools/BashTool/sedValidation.ts(406,60): error TS2339: Property 'error' does not exist on type 'ShellParseResult'.
-  Property 'error' does not exist on type '{ success: true; tokens: ParseEntry[]; }'.

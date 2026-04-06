@@ -1,7 +1,0 @@
-# Errors in src/utils/model/modelCapabilities.ts
-
-src/utils/model/modelCapabilities.ts(93,55): error TS2769: No overload matches this call.
-  Overload 1 of 2, '(query?: ModelListParams, options?: RequestOptions<unknown>): PagePromise<ModelInfosPage, ModelInfo>', gave the following error.
-    Object literal may only specify known properties, and 'betas' does not exist in type 'ModelListParams'.
-  Overload 2 of 2, '(options?: RequestOptions<unknown>): PagePromise<ModelInfosPage, ModelInfo>', gave the following error.
-    Object literal may only specify known properties, and 'betas' does not exist in type 'RequestOptions<unknown>'.

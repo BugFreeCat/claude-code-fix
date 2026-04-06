@@ -1,6 +1,0 @@
-# Errors in src/tasks/RemoteAgentTask/RemoteAgentTask.tsx
-
-src/tasks/RemoteAgentTask/RemoteAgentTask.tsx(192,14): error TS2339: Property 'notified' does not exist on type 'unknown'.
-src/tasks/RemoteAgentTask/RemoteAgentTask.tsx(197,7): error TS2698: Spread types may only be created from object types.
-src/tasks/RemoteAgentTask/RemoteAgentTask.tsx(746,13): error TS2698: Spread types may only be created from object types.
-src/tasks/RemoteAgentTask/RemoteAgentTask.tsx(772,13): error TS2698: Spread types may only be created from object types.

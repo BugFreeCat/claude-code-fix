@@ -1,8 +1,0 @@
-# Errors in src/tools/WebFetchTool/utils.ts
-
-src/tools/WebFetchTool/utils.ts(91,50): error TS2344: Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/types/stubs", { with: { "resolution-mode": "import" } })' does not satisfy the constraint 'abstract new (...args: any) => any'.
-  Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/types/stubs", { with: { "resolution-mode": "import" } })' provides no match for the signature 'new (...args: any): any'.
-src/tools/WebFetchTool/utils.ts(92,53): error TS2344: Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/types/stubs", { with: { "resolution-mode": "import" } })' does not satisfy the constraint 'abstract new (...args: any) => any'.
-  Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/types/stubs", { with: { "resolution-mode": "import" } })' provides no match for the signature 'new (...args: any): any'.
-src/tools/WebFetchTool/utils.ts(95,16): error TS2351: This expression is not constructable.
-  Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/src/types/stubs", { with: { "resolution-mode": "import" } })' has no construct signatures.

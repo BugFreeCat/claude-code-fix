@@ -1,4 +1,0 @@
-# Errors in src/services/compact/compact.ts
-
-src/services/compact/compact.ts(798,21): error TS2339: Property 'type' does not exist on type 'never'.
-src/services/compact/compact.ts(798,42): error TS2339: Property 'isCompactSummary' does not exist on type 'never'.

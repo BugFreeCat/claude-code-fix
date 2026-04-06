@@ -1,4 +1,0 @@
-# Errors in src/utils/stats.ts
-
-src/utils/stats.ts(200,26): error TS2339: Property 'type' does not exist on type 'never'.
-src/utils/stats.ts(201,48): error TS2339: Property 'timeSavedMs' does not exist on type 'never'.

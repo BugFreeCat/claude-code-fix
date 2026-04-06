@@ -1,6 +1,0 @@
-# Errors in src/utils/worktree.ts
-
-src/utils/worktree.ts(423,19): error TS2349: This expression is not callable.
-  Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/ignore/index")' has no call signatures.
-src/utils/worktree.ts(1296,64): error TS2339: Property 'baseBranch' does not exist on type 'WorktreeCreateResult'.
-  Property 'baseBranch' does not exist on type '{ worktreePath: string; worktreeBranch: string; headCommit: string; existed: true; }'.

@@ -1,3 +1,0 @@
-# Errors in src/services/api/logging.ts
-
-src/services/api/logging.ts(4,3): error TS2305: Module '"@anthropic-ai/sdk/resources/beta/messages/messages.mjs"' has no exported member 'BetaStopReason'.

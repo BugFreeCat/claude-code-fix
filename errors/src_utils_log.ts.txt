@@ -1,6 +1,0 @@
-# Errors in src/utils/log.ts
-
-src/utils/log.ts(234,5): error TS2322: Type 'Dirent<string>[]' is not assignable to type 'Dirent<Buffer<ArrayBufferLike>>[]'.
-  Type 'Dirent<string>' is not assignable to type 'Dirent<Buffer<ArrayBufferLike>>'.
-    Type 'string' is not assignable to type 'Buffer<ArrayBufferLike>'.
-src/utils/log.ts(241,35): error TS2345: Argument of type 'Buffer<ArrayBufferLike>' is not assignable to parameter of type 'string'.

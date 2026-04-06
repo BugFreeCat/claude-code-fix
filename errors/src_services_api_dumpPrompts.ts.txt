@@ -1,7 +1,0 @@
-# Errors in src/services/api/dumpPrompts.ts
-
-src/services/api/dumpPrompts.ts(151,3): error TS2322: Type '(input: RequestInfo | URL, init?: RequestInit) => Promise<Response>' is not assignable to type 'Fetch'.
-  Types of parameters 'input' and 'url' are incompatible.
-    Type 'RequestInfo' is not assignable to type 'URL | RequestInfo'.
-      Type 'URLLike' is not assignable to type 'URL | RequestInfo'.
-        Type 'URLLike' is missing the following properties from type 'URL': hash, host, hostname, origin, and 8 more.

@@ -1,3 +1,0 @@
-# Errors in src/utils/swarm/spawnInProcess.ts
-
-src/utils/swarm/spawnInProcess.ts(151,44): error TS2554: Expected 1-2 arguments, but got 3.

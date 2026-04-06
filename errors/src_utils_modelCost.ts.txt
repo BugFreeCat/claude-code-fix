@@ -1,4 +1,0 @@
-# Errors in src/utils/modelCost.ts
-
-src/utils/modelCost.ts(139,12): error TS2339: Property 'server_tool_use' does not exist on type 'BetaUsage'.
-src/utils/modelCost.ts(151,30): error TS2339: Property 'speed' does not exist on type 'BetaUsage'.

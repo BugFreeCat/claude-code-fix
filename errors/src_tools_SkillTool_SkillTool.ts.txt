@@ -1,9 +1,0 @@
-# Errors in src/tools/SkillTool/SkillTool.ts
-
-src/tools/SkillTool/SkillTool.ts(381,40): error TS2339: Property 'stripCanonicalPrefix' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.
-src/tools/SkillTool/SkillTool.ts(385,42): error TS2339: Property 'getDiscoveredRemoteSkill' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.
-src/tools/SkillTool/SkillTool.ts(496,40): error TS2339: Property 'stripCanonicalPrefix' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.
-src/tools/SkillTool/SkillTool.ts(609,40): error TS2339: Property 'stripCanonicalPrefix' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.
-src/tools/SkillTool/SkillTool.ts(975,11): error TS2339: Property 'getDiscoveredRemoteSkill' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.
-src/tools/SkillTool/SkillTool.ts(975,37): error TS2339: Property 'loadRemoteSkill' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.
-src/tools/SkillTool/SkillTool.ts(975,54): error TS2339: Property 'logRemoteSkillLoaded' does not exist on type '{ default: any; isSkillSearchEnabled: any; }'.

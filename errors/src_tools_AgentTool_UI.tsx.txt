@@ -1,3 +1,0 @@
-# Errors in src/tools/AgentTool/UI.tsx
-
-src/tools/AgentTool/UI.tsx(382,7): error TS2353: Object literal may only specify known properties, and 'inference_geo' does not exist in type 'BetaUsage'.

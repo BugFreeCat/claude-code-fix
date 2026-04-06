@@ -1,4 +1,0 @@
-# Errors in src/tools/ScheduleCronTool/prompt.ts
-
-src/tools/ScheduleCronTool/prompt.ts(42,11): error TS2554: Expected 2 arguments, but got 3.
-src/tools/ScheduleCronTool/prompt.ts(60,5): error TS2554: Expected 2 arguments, but got 3.

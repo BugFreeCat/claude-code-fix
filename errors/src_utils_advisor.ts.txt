@@ -1,3 +1,0 @@
-# Errors in src/utils/advisor.ts
-
-src/utils/advisor.ts(118,28): error TS2339: Property 'iterations' does not exist on type 'BetaUsage'.

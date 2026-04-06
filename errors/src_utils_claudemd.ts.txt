@@ -1,4 +1,0 @@
-# Errors in src/utils/claudemd.ts
-
-src/utils/claudemd.ts(1395,12): error TS2349: This expression is not callable.
-  Type 'typeof import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/ignore/index")' has no call signatures.

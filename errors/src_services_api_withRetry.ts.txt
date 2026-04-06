@@ -1,8 +1,0 @@
-# Errors in src/services/api/withRetry.ts
-
-src/services/api/withRetry.ts(525,8): error TS2352: Conversion of type 'import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/@anthropic-ai/sdk/core").Headers' to type 'Headers' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
-  Type 'Headers' is missing the following properties from type 'Headers': append, delete, get, getSetCookie, and 6 more.
-src/services/api/withRetry.ts(732,44): error TS2349: This expression is not callable.
-  Type 'String' has no call signatures.
-src/services/api/withRetry.ts(815,38): error TS2349: This expression is not callable.
-  Type 'String' has no call signatures.

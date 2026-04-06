@@ -1,3 +1,0 @@
-# Errors in src/tools/BriefTool/BriefTool.ts
-
-src/tools/BriefTool/BriefTool.ts(97,11): error TS2554: Expected 2 arguments, but got 3.

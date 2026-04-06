@@ -1,6 +1,0 @@
-# Errors in src/services/claudeAiLimits.ts
-
-src/services/claudeAiLimits.ts(243,35): error TS2345: Argument of type 'import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/@types/node-fetch/index").Headers' is not assignable to parameter of type 'Headers'.
-  Type 'Headers' is missing the following properties from type 'Headers': getSetCookie, toJSON, count, getAll
-src/services/claudeAiLimits.ts(499,52): error TS2345: Argument of type 'import("/Users/liuqianzhen/Mine/claude-code-sourcemap/restored-src/node_modules/@anthropic-ai/sdk/core").Headers' is not assignable to parameter of type 'Headers'.
-  Type 'Headers' is missing the following properties from type 'Headers': append, delete, get, getSetCookie, and 6 more.
